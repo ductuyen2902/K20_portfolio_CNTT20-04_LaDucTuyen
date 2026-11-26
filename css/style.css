@@ -84,7 +84,7 @@ section {
 }
 
 .hero {
-  background: var(--soft);
+  background: rgb(219, 166, 166);
   padding: 1.5rem;
   border-radius: 1rem;
 }
